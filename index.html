@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Futbol 3D</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="vig"></div><div id="achT"></div><div id="fps" style="position:fixed;left:8px;top:4px;z-index:6;font:13px Arial;opacity:.7"></div>
+<div id="hud" class="hide"><div class="pill" id="sc"></div><div class="pill" id="tm"></div></div>
+<button class="btn alt hide" id="pause">Pauza</button>
+<div id="toast"></div>
+<div id="ctl" class="hide">
+  <div id="joy"><div id="knob"></div></div>
+  <div id="acts">
+    <button class="act" id="bLob">Oshirish<small>K</small></button>
+    <button class="act" id="bLong">Uzoq zarba<small>J</small></button>
+    <button class="act" id="bDrib">Dribling<small>Space</small></button>
+  </div>
+</div>
+
+<div class="ov" id="menu"><div class="card">
+  <h1>FUTBOL <b>3D</b></h1>
+  <p class="sub">6 ga 6 · mega stadion · v3 yangi grafika</p>
+  <button class="btn" id="play">O’yinni boshlash</button>
+  <button class="btn alt" id="tMine"></button>
+  <button class="btn alt" id="tOpp"></button>
+  <button class="btn alt" id="kitB"></button>
+  <button class="btn alt" id="diff"></button>
+  <button class="btn alt" id="how">Qo’llanma</button>
+  <button class="btn alt" id="achB">Yutuqlar</button>
+  <p id="best" class="sub" style="margin-top:14px"></p>
+</div></div>
+
+<div class="ov hide" id="helpP"><div class="card help">
+  <h2>Qo’llanma</h2>
+  <p><b>Harakat:</b> WASD / strelkalar yoki chap joystik. Topga eng yaqin o’yinchi avtomatik tanlanadi (oyog’i ostida sariq halqa).</p>
+  <p><b>Dribling:</b> tezlik oshadi, himoyachi topni olishi qiyinlashadi.</p>
+  <p><b>Uzoq zarba:</b> kuchli, past zarba.</p>
+  <p><b>Oshirish:</b> top havodan oshib, darvozabon ustidan tushadi.</p>
+  <p><b>Almashtirish:</b> Pauza → Almashtirish. Maydondagi va zaxiradagi o’yinchini tanlang. Forma ham shu yerda almashadi.</p>
+  <p><b>Qoidalar:</b> chiziqdan chiqqan top – aut (otish), darvoza chizig’idan chiqsa – burchak yoki darvozadan zarba. Qo’pol tackle – shtraf, jarima maydonida bo’lsa – penalti.</p>
+  <button class="btn" data-back>Orqaga</button>
+</div></div>
+
+<div class="ov hide" id="achP"><div class="card help"><h2>Yutuqlar</h2><div id="achL"></div><button class="btn" id="achBack">Orqaga</button></div></div>
+<div class="ov hide" id="pauseP"><div class="card">
+  <h2>Pauza</h2>
+  <button class="btn" id="resume">Davom etish</button>
+  <button class="btn alt" id="subs">Almashtirish</button>
+  <button class="btn alt" id="kit2">Formani almashtirish</button>
+  <button class="btn alt" id="restart">Qayta boshlash</button>
+  <button class="btn alt" data-menu>Menyu</button>
+</div></div>
+
+<div class="ov hide" id="subP"><div class="card">
+  <h2>Almashtirish</h2>
+  <p id="subMsg" class="sub"></p><h3>Maydonda</h3><div id="fl"></div>
+  <h3>Zaxira</h3><div id="bn"></div>
+  <button class="btn" id="subBack">Tayyor</button>
+</div></div>
+
+<div class="ov hide" id="overP"><div class="card">
+  <h2 id="resT"></h2><p id="res" style="font-size:28px"></p>
+  <button class="btn" id="again">Yana o’ynash</button>
+  <button class="btn alt" data-menu>Menyu</button>
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
